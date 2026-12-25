@@ -1,0 +1,19 @@
+X:1
+T: ハモればご近所
+M: 4/4
+L: 1/8
+Q: 1/4=84
+K: C
+%%score [S A T B]
+[V: S clef=treble name="Sop" snm="S"]
+EGGA ccAG|DFAc d4|eedc ccd2|c2d2e2e2|d4d4|!fermata!e8|]
+w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ
+[V: A clef=treble name="Alto" snm="A"]
+CCEE GGEE|DDFF F4|AAAA _A_A_A2|G2G2G2G2|F4F4|!fermata!G8|]
+w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ
+[V: T clef=bass name="Ten" snm="T"]
+G,G,CC CCCC|A,A,CC B,4|CCCC CCC2|C2C2^C2^C2|=C4B,4|!fermata!C8|]
+w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ
+[V: B clef=bass name="Bass" snm="B"]
+C,C,C,C, A,,A,,A,,A,,|D,D,D,D, G,4|F,F,F,F, F,F,F,2|E,2E,2A,2A,2|D,4G,4|!fermata!C,8|]
+w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ
