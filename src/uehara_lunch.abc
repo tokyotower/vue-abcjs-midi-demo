@@ -12,7 +12,7 @@ w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て �
 CDEF GAFE|DDEF F4|AAGA _A_A_A2|G2G2G2G2|A4A4|!fermata!d4B4|]
 w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ よ
 [V: T clef=bass name="Ten" snm="T"]
-G,A,B,C DCB,C|A,A,DC B,4|CCB,C CCC2|C2C2^C2^C2|=E4F4|!fermata!A,4A,4|]
+G,A,B,C DEDC|A,G,DC B,4|CCB,C CCC2|C2C2^C2^C2|=E4F4|!fermata!A4A4|]
 w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ よ
 [V: B clef=bass name="Bass" snm="B"]
 C,C,B,,C, A,,A,,B,,C,|D,D,E,F, G,4|F,F,C,F, F,F,F,2|E,2E,2A,2A,2|D,4G,4|!fermata!C,4^C,4|]
