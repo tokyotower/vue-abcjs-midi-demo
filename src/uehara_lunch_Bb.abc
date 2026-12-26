@@ -6,10 +6,10 @@ Q: 1/4=84
 K: Bb
 %%score [S A T B]
 [V: S clef=treble name="Sop" snm="S"]
-DEFG ABGF|EGBd c4|dedc BBc2|B2c2d3B|A4B4|!fermata!f4d4|]
+DEFG ABGF|EGBd c4|dedc BBc2|B3/2z/2 c3/2z/2 d3B|A4B4|!fermata!f4d4|]
 w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ よ
 [V: A clef=treble name="Alto" snm="A"]
-B,CDE FGED|CCDE E4|GGFG _G_G_G2|F2F2F2F2|G4G4|!fermata!c4A4|]
+B,CDE FGED|CCDE E4|GGFG _G_G_G2|F3/2z/2 F3/2z/2 F2F2|G4G4|!fermata!c4A4|]
 w:あ ざ ぶ の お か か ら と み が や へ は な れ て い て も ハ モ れ ば ご きん じょ よ
 [V: T clef=treble-8 name="Ten" snm="T"]
 FGAB cdcB|GFcB A4|BBAB BBB2|B2B2=B2=B2|d4e4|!fermata!g4g4|]
